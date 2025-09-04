@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+/* Old styles */
 #root {
   max-width: 1280px;
   margin: 0 auto;
@@ -20,12 +20,8 @@
 }
 
 @keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -34,13 +30,11 @@
   }
 }
 
-.card {
-  padding: 2em;
-}
+.card { padding: 2em; }
 
-.read-the-docs {
-  color: #888;
-=======
+.read-the-docs { color: #888; }
+
+/* New styles */
 body {
   font-family: 'Arial', sans-serif;
   background: #f0f4f8;
@@ -58,9 +52,7 @@ body {
   text-align: center;
 }
 
-h1 {
-  color: #333;
-}
+h1 { color: #333; }
 
 .average {
   font-size: 18px;
@@ -87,13 +79,9 @@ h1 {
   transition: 0.3s;
 }
 
-.feedback-form button:hover {
-  background: #0056b3;
-}
+.feedback-form button:hover { background: #0056b3; }
 
-.feedback-list {
-  margin-top: 20px;
-}
+.feedback-list { margin-top: 20px; }
 
 .feedback-item {
   background: #e7f3ff;
@@ -104,19 +92,10 @@ h1 {
   position: relative;
 }
 
-.feedback-item h3 {
-  margin: 0 0 5px 0;
-}
+.feedback-item h3 { margin: 0 0 5px 0; }
+.feedback-item p { margin: 5px 0 0 0; }
 
-.feedback-item p {
-  margin: 5px 0 0 0;
-}
-
-.buttons {
-  position: absolute;
-  top: 15px;
-  right: 15px;
-}
+.buttons { position: absolute; top: 15px; right: 15px; }
 
 .edit-btn {
   background: #28a745;
@@ -128,10 +107,7 @@ h1 {
   margin-right: 5px;
   transition: 0.3s;
 }
-
-.edit-btn:hover {
-  background: #1e7e34;
-}
+.edit-btn:hover { background: #1e7e34; }
 
 .delete-btn {
   background: #ff4d4d;
@@ -142,19 +118,11 @@ h1 {
   cursor: pointer;
   transition: 0.3s;
 }
+.delete-btn:hover { background: #cc0000; }
 
-.delete-btn:hover {
-  background: #cc0000;
-}
+.no-feedback { color: #777; margin-top: 20px; }
 
-.no-feedback {
-  color: #777;
-  margin-top: 20px;
-}
-
-.rating, .rating-display {
-  margin: 10px 0;
-}
+.rating, .rating-display { margin: 10px 0; }
 
 .star {
   font-size: 25px;
@@ -164,11 +132,5 @@ h1 {
   margin-right: 5px;
 }
 
-.star.filled {
-  color: #ffc107;
-}
-
-.star:hover {
-  transform: scale(1.2);
->>>>>>> f3ba74cdfe170d1e3d9cb32245ceb9088af0cc92
-}
+.star.filled { color: #ffc107; }
+.star:hover { transform: scale(1.2); }
